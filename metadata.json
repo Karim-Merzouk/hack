@@ -1,0 +1,7 @@
+{
+  "name": "Yalidine Smart Delivery",
+  "description": "Optimized delivery management application featuring route optimization, partner handover for absent clients, and secure double-validation protocols.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
